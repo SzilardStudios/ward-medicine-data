@@ -1,12 +1,12 @@
 {
   "format": 1,
-  "version": "2026-W50",
-  "released": "2026-12-07",
-  "source": "NHS dm+d release 12.0.0, 7 Dec 2026",
-  "file": "dmd-pack-2026-W50.json",
-  "bytes": 2921346,
-  "crc32": "413b090a",
-  "products": 17016,
-  "brands": 16318,
-  "gtins": 32245
+  "version": "2026-W51",
+  "released": "2026-12-14",
+  "source": "NHS dm+d release 12.1.0, 14 Dec 2026",
+  "file": "dmd-pack-2026-W51.json",
+  "bytes": 2922252,
+  "crc32": "d86ca9b3",
+  "products": 17018,
+  "brands": 16321,
+  "gtins": 32270
 }
